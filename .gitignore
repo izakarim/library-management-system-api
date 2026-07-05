@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.db
+*.log
+appsettings.Development.json
+src/LibraryManagement.Api/appsettings.json
